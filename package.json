@@ -269,9 +269,9 @@
     "@vscode/test-electron": "^3.1.0",
     "@vscode/vsce": "^4.1.1",
     "esbuild": "^0.28.1",
-    "eslint": "^10.8.0",
+    "eslint": "^10.17.0",
     "glob": "^13.0.6",
-    "mocha": "^11.8.0",
+    "mocha": "^12.0.3",
     "typescript": "^5.9.3"
   },
   "overrides": {
@@ -279,7 +279,7 @@
   },
   "dependencies": {
     "@ts-morph/bootstrap": "^0.29.0",
-    "axios": "^1.19.0",
+    "axios": "^1.22.0",
     "vscode-css-languageservice": "^6.3.10",
     "vscode-html-languageservice": "^5.6.2"
   }
