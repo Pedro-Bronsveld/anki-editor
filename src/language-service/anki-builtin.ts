@@ -164,9 +164,22 @@ export const builtinFiltersList: readonly BuiltInFilter[] = [
     {
         name: "nc",
         description: "Ignores characters combined with other characters, such as diacritics, when comparing the typed input to the field's content.\n\n" +
-            "Can only be used directly after the 'type' filter.\n\n" +
+            "Can only be used as modifier following the `type` filter.\n\n" +
+            "Can be combined with other modifiers of the `type` filter.\n\n" +
             "### Example\n\n" +
-            quotedCodeBlock(TEMPLATE_LANGUAGE_ID, "{{type:nc:Field}}"),
+            quotedCodeBlock(TEMPLATE_LANGUAGE_ID, "{{type:nc:Field}}") +
+            docsLink("Ignoring Diacritics", "https://docs.ankiweb.net/manual/templates/fields#ignoring-diacritics"),
+        fieldRequired: true,
+        requiredPrecedingFilter: "type"
+    },
+    {
+        name: "ci",
+        description: "Ignores differences in lowercase and uppercase letters when comparing the typed input to the field's content.\n\n" +
+            "Can only be used as modifier following the `type` filter.\n\n" +
+            "Can be combined with other modifiers of the `type` filter.\n\n" +
+            "### Example\n\n" +
+            quotedCodeBlock(TEMPLATE_LANGUAGE_ID, "{{type:ci:Field}}") +
+            docsLink("Ignoring Capitalization", "https://docs.ankiweb.net/manual/templates/fields#ignoring-capitalization"),
         fieldRequired: true,
         requiredPrecedingFilter: "type"
     },

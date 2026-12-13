@@ -224,7 +224,7 @@ export default class TemplateDiagnosticsProvider extends LanguageFeatureProvider
                         else if (config.get("invalidFilterDiagnostics") && filter && builtInFilter
                             && missingRequiredPrecedingFilter(builtInFilter, replacement.filterSegments.slice(0, i)))
                             allDiagnostics.push(createDiagnostic(document, filter.start, filter.end,
-                                `'${filter.content}' can only be used directly after the '${builtInFilter.requiredPrecedingFilter}' filter.`,
+                                `'${filter.content}' can only be used as modifier after the '${builtInFilter.requiredPrecedingFilter}' filter.`,
                                 DiagnosticCode.missingPrecedingFilter));
                         // Check for cloze filter used on non-cloze template
                         else if (modelAvailable && !modelProbablyCloze && (filter?.content === "cloze" || filter?.content === "cloze-only"))

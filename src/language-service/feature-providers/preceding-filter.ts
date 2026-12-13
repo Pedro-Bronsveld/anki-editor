@@ -8,7 +8,5 @@ export const missingRequiredPrecedingFilter = (builtInFilter: BuiltInFilter, pre
     if (typeof builtInFilter.requiredPrecedingFilter === "string" && precedingFilterSegments.length === 0)
         return true;
     
-    const precedingFilterSegment = precedingFilterSegments[precedingFilterSegments.length-1];
-    
-    return precedingFilterSegment.filter?.content !== builtInFilter.requiredPrecedingFilter;
+    return !precedingFilterSegments.some(segment => segment.filter?.content === builtInFilter.requiredPrecedingFilter);
 }
