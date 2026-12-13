@@ -1,5 +1,10 @@
 # Change Log
 
+## [1.0.11] - 2026-12-13
+
+* Added support for case ignore ci modifier for the type filter.
+* Updated filter parsing to support multiple modifiers for one filter.
+
 ## [1.0.10] - 2026-08-03
 
 * Fixed a bug where `styling.css` could not be loaded if its note type contained a forward slash in its name.

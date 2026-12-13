@@ -2,7 +2,7 @@
   "name": "anki-editor",
   "displayName": "Anki Editor",
   "description": "Edit Anki card templates in Visual Studio Code with syntax highlighting and intellisense.",
-  "version": "1.0.10",
+  "version": "1.0.11",
   "author": "Pedro Bronsveld",
   "publisher": "pedro-bronsveld",
   "repository": {
@@ -267,7 +267,7 @@
     "@typescript-eslint/eslint-plugin": "^8.66.0",
     "@typescript-eslint/parser": "^8.66.0",
     "@vscode/test-electron": "^3.1.0",
-    "@vscode/vsce": "^3.9.2",
+    "@vscode/vsce": "^4.1.1",
     "esbuild": "^0.28.1",
     "eslint": "^10.8.0",
     "glob": "^13.0.6",
